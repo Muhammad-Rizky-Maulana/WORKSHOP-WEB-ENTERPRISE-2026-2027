@@ -28,3 +28,6 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+/database/database.sqlite
+/brewpoint_backup_before_migrations.sql
+/database_structure.sql
